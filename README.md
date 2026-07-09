@@ -9,16 +9,4 @@ This project explores time-series forecasting techniques applied to historical B
 * **Environment:** Built and optimized for Google Colab with GPU acceleration support.
 
 ## Dataset
-The data consists of historical Bitcoin prices. *(Note: Add a sentence here about where you got the data, e.g., Yahoo Finance, Binance API, Kaggle).*
-
-## How to Run
-1. Clone this repository:
-   `git clone https://github.com/YourUsername/your-repo-name.git`
-2. Install dependencies:
-   `pip install -r requirements.txt`
-3. Open `Time_Series_Forecasting.ipynb` in Jupyter Notebook, JupyterLab, or Google Colab.
-
-## Next Steps / Future Work
-* Transform raw prices into stationary log returns.
-* Implement statistical models (ARIMA/SARIMA).
-* Train Deep Learning models (LSTM/Transformer) and compare their performance against the naive baseline.
+The data consists of historical Bitcoin prices.
